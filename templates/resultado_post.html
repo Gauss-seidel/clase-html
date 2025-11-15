@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Usuarios registrados</title>
+</head>
+<body>
+    <h2>Usuarios registrados (POST)</h2>
+    <ul>
+        {% for email, clave in usuarios.items() %}
+            <li>{{ email }} : {{ clave }}</li>
+        {% endfor %}
+    </ul>
+    <a href="/">Volver</a>
+</body>
+</html>

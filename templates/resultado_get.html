@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultado de búsqueda</title>
+</head>
+<body>
+    <h2>Resultado GET</h2>
+    {% if encontrada %}
+        <p>La palabra "{{ palabra }}" <strong>existe</strong> en la lista.</p>
+    {% else %}
+        <p>La palabra "{{ palabra }}" <strong>no se encontró</strong>.</p>
+    {% endif %}
+    <a href="/">Volver</a>
+</body>
+</html>
